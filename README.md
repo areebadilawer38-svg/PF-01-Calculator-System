@@ -1,7 +1,7 @@
-# Calculater.cpp
-This project is a menu-driven calculator developed using C++. It allows users to perform various mathematical operations through a simple console interface.
+**🧮 Calculator System in C++**
+A simple menu-driven calculator developed using C++. This project demonstrates core Programming Fundamentals concepts such as functions, loops, switch statements, and input validation.
 
-Features
+**✨ Features**
 Addition
 Subtraction
 Multiplication
@@ -10,26 +10,23 @@ Modulus
 Power Calculation
 Square Root
 Input Validation
-Concepts Used
-Variables and Data Types
+
+**🛠 Technologies**
+C++
+Visual Studio Code
+Git & GitHub
+
+**🚀 How to Run**
+g++ calculator.cpp -o calculator
+./calculator
+
+**📚 Concepts Used**
 Functions
 Loops
 Switch Statements
 Conditional Statements
-Mathematical Functions
-Sample Output
-=================================** CALCULATOR SYSTEM**
-**Addition
-Subtraction
-Multiplication
-Division
-Modulus
-Power
-Square Root
-Exit**
+Error Handling
 
-_Author_
-_Areeba Dilawer Husain_
+**👨‍💻 Author**
+AREEBA DILAWER HUSAIN
 
-Language
-C++
